@@ -1,0 +1,104 @@
+# ========================
+# 1. Python 缓存与构建产物
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ========================
+# 2. Conda / 虚拟环境
+# ========================
+.venv/
+venv/
+env/
+ENV/
+.conda/
+conda-meta/
+conda-lock.yml
+
+# ========================
+# 3. IDE 与编辑器
+# ========================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*                     # Word 锁文件
+*.tmp
+
+# ========================
+# 4. 模型权重（绝对不要传）
+# ========================
+pretrained_models/
+*.pt
+*.pth
+*.onnx
+*.bin
+*.safetensors
+
+# ========================
+# 5. 大型原始输入音频（不传）
+# ========================
+# 95 MB 课程音频，clone 后用户自己准备
+reference.m4a
+斯坦福llm01.m4a
+*.m4a
+*.mp3
+
+# 克隆结果 wav 全部不传（seg_001 由下面的 ! 规则放行）
+output/03_segments/*.wav
+
+# ========================
+# 6. Whisper 模型缓存（不传）
+# ========================
+whisper_models/
+
+# ========================
+# 7. 日志与临时文件
+# ========================
+logs/
+*.log
+*.bak
+nohup.out
+
+# ========================
+# 8. 大型文件（保险起见）
+# ========================
+*.zip
+*.7z
+*.tar.gz
+ffmpeg-*/
+
+# ========================
+# ✅ 显式保留（覆盖上面的规则）
+# ========================
+# 参考音频（小，~1 MB，传上去方便用户体验）
+!reference_audio/
+
+# 翻译/转写文本产物（小，~300 KB，作为示例输出）
+!output/*.md
+!output/*.txt
+!output/*.json
+!output/03_segments/seg_001.wav

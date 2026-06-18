@@ -1,0 +1,1 @@
+from modelscope import snapshot_download; snapshot_download('iic/CosyVoice-300M', local_dir='E:\study\语音识别\项目四\CosyVoice\pretrained_models\CosyVoice-300M')
